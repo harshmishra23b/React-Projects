@@ -1,0 +1,56 @@
+.favorites-page {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.empty-message {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-top: 40px;
+}
+
+.favorites-list{
+    margin-top: 20px;
+}
+
+.favorite-item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: var(--card-bg);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.favorite-item:hover{
+    transform: translateY(-2px);
+}
+
+.favorite-content {
+    flex-grow: 1;
+}
+
+.favorite-weather{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.favorite-weather img{
+    width: 30px;
+    height: 30px;
+}
+
+.remove-btn{
+    background: none;
+    border: none;
+    color: var(--danger);
+    font-size: 1.5rem;
+    cursor: pointer;
+    padding: 0 10px;
+}

@@ -1,0 +1,17 @@
+[data-theme="dark"] .forecast-card{
+    background-color: #2a2a2a;
+}
+
+[data-theme="dark"] .header{
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] .current-weather,
+[data-theme = "dark"] .forecast{
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+[data-theme="dark"] input,
+[data-theme="dark"] button{
+    border-color: #444;
+}
